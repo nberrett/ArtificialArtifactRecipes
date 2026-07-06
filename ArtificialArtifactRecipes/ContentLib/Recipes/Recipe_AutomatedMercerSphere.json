@@ -1,0 +1,36 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "Name": "Automated Mercer Sphere",
+    "Ingredients": [
+        {
+            "Item": "Desc_ModularFrame",
+            "Amount": 10
+        },
+        {
+            "Item": "Desc_SAMFluctuator",
+            "Amount": 20
+        },
+        {
+            "Item": "Desc_Motor",
+            "Amount": 4
+        },
+        {
+            "Item": "Desc_CrystalOscillator",
+            "Amount": 2
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_WAT2",
+            "Amount": 1
+        }
+    ],
+    "ManufacturingDuration": 120,
+    "ProducedIn": [
+        "Build_ManufacturerMk1"
+    ],
+    "UnlockedBy": [
+        "Schematic_1-1"
+    ],
+    "RequireItemValidation": true
+}

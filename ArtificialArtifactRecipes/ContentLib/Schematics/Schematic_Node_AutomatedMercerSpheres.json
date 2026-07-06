@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+  "Name": "Automated Mercer Spheres",
+  "Type": "Milestone",
+  "Tier": 4,
+  "VisualKit": "Desc_WAT2_C",
+  "MenuPriority": 42.0,
+  "Time": 120,
+  "Cost": [
+    {
+      "Item": "Desc_WAT2_C",
+      "Amount": 10
+    }
+  ],
+  "Recipes": [
+    "Recipe_AutomatedMercerSphere"
+  ]
+}
