@@ -2,13 +2,21 @@
   "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
   "Name": "Automated Mercer Spheres",
   "Type": "Milestone",
-  "Tier": 4,
+  "Tier": 6,
   "VisualKit": "Desc_WAT2_C",
   "MenuPriority": 42.0,
   "Time": 120,
   "Cost": [
     {
       "Item": "Desc_WAT2_C",
+      "Amount": 5
+    },
+    {
+      "Item": "Desc_Motor",
+      "Amount": 50
+    },
+    {
+      "Item": "Desc_CrystalOscillator",
       "Amount": 10
     }
   ],

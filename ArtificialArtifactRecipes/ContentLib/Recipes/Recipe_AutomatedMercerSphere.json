@@ -1,5 +1,5 @@
 {
-    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Recipe.json",
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/master/JsonSchemas/CL_Recipe.json",
     "Name": "Automated Mercer Sphere",
     "Ingredients": [
         {
