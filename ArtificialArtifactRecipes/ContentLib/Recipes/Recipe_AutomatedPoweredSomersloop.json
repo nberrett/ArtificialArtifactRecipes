@@ -1,0 +1,36 @@
+{
+    "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/master/JsonSchemas/CL_Recipe.json",
+    "Name": "Powered Somersloop",
+    "Ingredients": [
+        {
+            "Item": "Desc_SpaceElevatorPart_2",
+            "Amount": 30
+        },
+        {
+            "Item": "Desc_CrystalShard",
+            "Amount": 10
+        },
+        {
+            "Item": "Desc_ComputerSuper_C",
+            "Amount": 5
+        },
+        {
+            "Item": "Desc_WAT2",
+            "Amount": 2
+        }
+    ],
+    "Products": [
+        {
+            "Item": "Desc_WAT2",
+            "Amount": 1
+        }
+    ],
+    "ManufacturingDuration": 120,
+    "ProducedIn": [
+        "Build_ManufacturerMk1","BP_WorkBenchComponent"
+    ],
+    "UnlockedBy": [
+        "Schematic_HUB_AutomatedSomersloop"
+    ],
+    "RequireItemValidation": true
+}

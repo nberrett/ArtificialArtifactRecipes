@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/budak7273/ContentLib_Documentation/main/JsonSchemas/CL_Schematic.json",
+  "Name": "Automated Powered Somersloops",
+  "Type": "Milestone",
+  "Tier": 8,
+  "VisualKit": "Desc_WAT1_C",
+  "MenuPriority": 42.0,
+  "Time": 120,
+  "Cost": [
+    {
+      "Item": "Desc_WAT1_C",
+      "Amount": 10
+    },
+    {
+      "Item": "Desc_Wat2_C",
+      "Amount": 50
+    },
+    {
+      "Item": "Desc_CrystalShard",
+      "Amount": 20
+    },
+    {
+      "Item": "Desc_ComputerSuper_C",
+      "Amount": 10
+    }
+  ],
+  "Recipes": [
+    "Recipe_AutomatedPoweredSomersloop"
+  ]
+}
